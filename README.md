@@ -3,7 +3,7 @@
 **Generalizable Radio-Frequency Radiance Fields for Spatial Spectrum Synthesis**
 Kang Yang, Yuning Chen, Wan Du — CVPR 2026
 
-[![Paper](https://img.shields.io/badge/arXiv-2502.05708-b31b1b.svg)](https://arxiv.org/abs/2502.05708)
+[![Paper](https://img.shields.io/badge/arXiv-2502.05708-b31b1b.svg)](https://arxiv.org/pdf/2502.05708)
 [![Dataset](https://img.shields.io/badge/🤗%20Dataset-GRaF--sim-yellow)](https://huggingface.co/datasets/kyang73/GRaF-sim)
 [![Models](https://img.shields.io/badge/🤗%20Models-GRaF--pretrained-yellow)](https://huggingface.co/kyang73/GRaF-pretrained)
 
