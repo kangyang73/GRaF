@@ -1,0 +1,28 @@
+# Data and model artifacts (uploaded to HF, not Git)
+data/
+logs/
+pretrained/
+predictions*/
+tensorboard/
+*.pth
+
+# Generated configs (from scripts/gen_config.sh)
+configs/type1_*.yaml
+configs/type2_*.yaml
+configs/type3_*.yaml
+configs/type4_*.yaml
+
+
+# Local scratch
+temp/
+
+# Python
+.graf/
+__pycache__/
+*.py[cod]
+
+# IDE / OS
+.claude/
+.vscode/
+.idea/
+.DS_Store
